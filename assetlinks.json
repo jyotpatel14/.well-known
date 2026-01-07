@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.poc_dynamic_links",
+      "sha256_cert_fingerprints": [
+        "37:A9:80:21:43:59:A1:66:34:A4:4A:7F:31:59:AA:11:A8:09:3D:7E:15:C7:BA:F7:5F:AD:37:9A:08:00:0E:D7"
+      ]
+    }
+  }
+]
